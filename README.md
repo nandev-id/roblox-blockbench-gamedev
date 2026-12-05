@@ -33,7 +33,7 @@ MCP server setup and tool names vary by implementation. Use the server maintaine
 From a client that supports the Agent Skills ecosystem:
 
 ```bash
-npx skills add <owner>/roblox-blockbench-gamedev
+npx skills add nandev-id/roblox-blockbench-gamedev
 ```
 
 Replace `<owner>` with the GitHub account or organization that hosts this repository. The CLI detects supported clients; select Claude Code, OpenAI Codex, Cursor, OpenCode, Cline, Roo Code, or Windsurf when prompted if needed. To install from a local checkout, run `npx skills add ./path/to/roblox-blockbench-gamedev`.
