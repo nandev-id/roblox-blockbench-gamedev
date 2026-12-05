@@ -1,0 +1,24 @@
+{
+  "comment": "Illustrative MCP configuration only. Client schemas and server transports vary; adapt these entries to the MCP client and server documentation.",
+  "mcpServers": {
+    "blockbench": {
+      "url": "http://localhost:3000/bb-mcp",
+      "transport": "streamable-http",
+      "description": "Local Blockbench MCP endpoint"
+    },
+    "roblox-studio": {
+      "command": "node",
+      "args": ["<PATH_TO_ROBLOX_STUDIO_MCP_SERVER>/dist/index.js"],
+      "env": {
+        "ROBLOX_STUDIO_MCP_HOST": "127.0.0.1",
+        "ROBLOX_STUDIO_MCP_PORT": "<PORT>"
+      },
+      "description": "Roblox Studio MCP server; replace command, path, and environment values with the server's documented settings"
+    }
+  },
+  "platformNotes": {
+    "windows": "Use an absolute path such as C:\\tools\\roblox-studio-mcp\\dist\\index.js and ensure Node.js is on PATH.",
+    "macos": "Use an absolute path such as /Users/<user>/tools/roblox-studio-mcp/dist/index.js.",
+    "linux": "Use an absolute path such as /home/<user>/tools/roblox-studio-mcp/dist/index.js. Roblox Studio availability and MCP integration depend on the environment."
+  }
+}
